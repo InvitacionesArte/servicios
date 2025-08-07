@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecnoTutoriales | Aprende Diseño, Programación e IA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">Tecno<span>Tutoriales</span></a>
+            <nav class="navbar">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#videos" class="nav-link">Videos</a></li>
+                    <li><a href="#categorias" class="nav-link">Categorías</a></li>
+                    <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Aprende Tecnología <span>de Forma Divertida</span></h1>
+                <p class="hero-text">Tutoriales de diseño gráfico, programación, IA y más.</p>
+                <a href="#videos" class="btn btn-hero">Explora Videos <i class="fas fa-arrow-down"></i></a>
+            </div>
+            <div class="hero-wave">
+                <svg viewBox="0 0 500 150" preserveAspectRatio="none">
+                    <path d="M0.00,49.98 C149.99,150.00 349.20,-49.98 500.00,49.98 L500.00,150.00 L0.00,150.00 Z"></path>
+                </svg>
+            </div>
+        </section>
+
+        <section id="videos" class="videos-section">
+            <h2 class="section-title">Últimos <span>Tutoriales</span></h2>
+            <div class="video-grid" id="video-container">
+                <!-- Los videos se cargarán dinámicamente con JavaScript -->
+            </div>
+        </section>
+
+        <section id="categorias" class="categories-section">
+            <h2 class="section-title">Explora <span>Categorías</span></h2>
+            <div class="categories-grid">
+                <div class="category-card" data-category="diseno">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>Diseño Gráfico</h3>
+                    <p>Tutoriales de Photoshop, Illustrator y más.</p>
+                    <div class="category-overlay"></div>
+                </div>
+                <div class="category-card" data-category="programacion">
+                    <i class="fas fa-code"></i>
+                    <h3>Programación</h3>
+                    <p>HTML, CSS, JavaScript, Python, etc.</p>
+                    <div class="category-overlay"></div>
+                </div>
+                <div class="category-card" data-category="ia">
+                    <i class="fas fa-robot"></i>
+                    <h3>Inteligencia Artificial</h3>
+                    <p>Machine Learning, ChatGPT, Stable Diffusion.</p>
+                    <div class="category-overlay"></div>
+                </div>
+                <div class="category-card" data-category="tips">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Tips & Consejos</h3>
+                    <p>Trucos para mejorar tu productividad.</p>
+                    <div class="category-overlay"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre-mi" class="about-section">
+            <div class="about-content">
+                <h2 class="section-title">Sobre <span>Mí</span></h2>
+                <p>¡Hola! Soy un apasionado de la tecnología y me encanta compartir mis conocimientos a través de tutoriales. Mi objetivo es hacer que el aprendizaje sea divertido y accesible para todos.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="https://via.placeholder.com/400x400" alt="Foto del creador" class="profile-img">
+                <div class="tech-icons">
+                    <i class="fab fa-html5"></i>
+                    <i class="fab fa-css3-alt"></i>
+                    <i class="fab fa-js"></i>
+                    <i class="fab fa-python"></i>
+                    <i class="fas fa-ai"></i>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <h2 class="section-title">Contacta <span>Conmigo</span></h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Nombre" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Mensaje" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-submit">Enviar Mensaje <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <a href="#" class="logo">Tecno<span>Tutoriales</span></a>
+                <p>Aprendiendo tecnología juntos.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#videos">Videos</a></li>
+                    <li><a href="#categorias">Categorías</a></li>
+                    <li><a href="#sobre-mi">Sobre Mí</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h3>Sígueme</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 TecnoTutoriales. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
